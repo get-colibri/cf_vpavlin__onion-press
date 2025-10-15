@@ -1,0 +1,25 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "Capability for the main window",
+  "windows": ["main"],
+  "permissions": [
+    "core:default",
+    "opener:default",
+     {
+      "identifier": "shell:allow-execute",
+      "allow": [
+        {
+          "name": "binaries/tor",
+          "sidecar": true,
+          "args": true
+        },
+        {
+          "name": "binaries/ghost-cli",
+          "sidecar": true,
+          "args": true
+        }
+      ]
+    }
+  ]
+}

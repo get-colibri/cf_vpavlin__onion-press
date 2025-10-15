@@ -1,0 +1,21 @@
+{
+  "name": "onion-press",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "tauri": "tauri"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2",
+    "@yao-pkg/pkg": "^6.7.0",
+    "ghost-cli": "^1.28.3"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "^2.8.0",
+    "any-observable": "^0.5.1",
+    "nexe": "^5.0.0-beta.4",
+    "rxjs": "^7.8.2",
+    "sqlite3": "^5.1.7"
+  }
+}

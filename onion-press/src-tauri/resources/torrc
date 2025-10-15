@@ -1,0 +1,5 @@
+# Path to store onion service keys and data (use an app-writable directory)
+HiddenServiceDir /tmp/tor_hidden_service/
+
+# Map onion port 80 to your local app's port (e.g., if your Tauri app serves on 8080)
+HiddenServicePort 80 127.0.0.1:2368
