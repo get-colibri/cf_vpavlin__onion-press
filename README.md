@@ -1,5 +1,6 @@
 # onion-press
-A simple Docker Compose to run WordPress and Ghost as Onion Services
+
+A simple Docker Compose to run WordPress and Ghossadsadasdt as Onion Services
 
 # Prerequisites
 
@@ -11,6 +12,7 @@ You will need [Docker](https://docs.docker.com/get-started/get-docker/) and [Doc
 
 To run all services (WordPress, Ghost, and the onion service):
 
+
 ```
 docker compose up -d
 ```
@@ -18,6 +20,7 @@ docker compose up -d
 ## Running only WordPress
 
 To run only WordPress and the required services:
+
 
 ```
 docker compose up -d wordpress
@@ -27,6 +30,7 @@ docker compose up -d wordpress
 
 To run only Ghost and the required services:
 
+
 ```
 docker compose up -d ghost
 ```
@@ -35,11 +39,13 @@ docker compose up -d ghost
 
 Verify the Tor bootstrap is done
 
+
 ```
 docker compose logs onionize | grep "Bootstrapped 100% (done): Done"
 ```
 
 Get the WordPress Onion hostname
+
 
 ```
 docker exec onionize cat /var/lib/tor/onion_services/wordpress/hostname
@@ -47,11 +53,13 @@ docker exec onionize cat /var/lib/tor/onion_services/wordpress/hostname
 
 Get the Ghost Onion hostname
 
+
 ```
 docker exec onionize cat /var/lib/tor/onion_services/ghost/hostname
 ```
 
 When you access the returned Onion URLs you should see:
+
 - For WordPress: the WordPress initial setup page
 - For Ghost: the Ghost initial setup page
 
